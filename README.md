@@ -39,7 +39,7 @@ uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 4. Run .apk program
 
-##API Endpoints
+## API Endpoints
 GET /doviz/dolar: Fetches current USD/TRY rate.
 GET /doviz/euro: Fetches current EUR/TRY rate.
 GET /doviz/sterlin: Fetches current GBP/TRY rate.
