@@ -1,0 +1,12 @@
+# Python ignore
+.venv/
+__pycache__/
+*.pyc
+
+# Flutter ignore
+.dart_tool/
+.idea/
+.vscode/
+build/
+*.iml
+android/local.properties
